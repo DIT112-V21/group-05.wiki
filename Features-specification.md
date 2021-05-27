@@ -55,3 +55,10 @@ The sensors should have good reliability.
 The car should start decelerating within 1.5 meters of the obstacle.
 ### NFR3: 
 The camera used should provide a clear image.
+
+## From Milestone 5
+
+### FR1:
+[]
+### FR2:
+[]
