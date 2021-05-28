@@ -10,6 +10,7 @@
 * The The maintainability of the car should high in order to decrease the usage cost.
 
 ##What has been done and why?##
+
 Because our target customers are hospitals. We have intended for the purposes for the car to be mainly used in the hospital & medical industry. The reason for this is to lessen the spreading of the current ongoing pandemic. Hence when we implemented the functionalities of the car we only considered those usage scenarios. The car has a set of very basic functions that makes a car and the reason for this is because we believed it was unnecessary to include them in a delivery remote controlled vehicle.
 
 * The car features the very basic mechanisms that builds a standard car. 
