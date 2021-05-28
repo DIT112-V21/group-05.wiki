@@ -59,6 +59,10 @@ The camera used should provide a clear image.
 ## From Milestone 5
 
 ### FR1:
-[]
+The user should be able to look at a list of deliveries.
 ### FR2:
-[]
+The staff should be able to schedule new deliveries.
+### FR3:
+Patients should be able to look at a list of deliveries scheduled for them specificly.
+### NFR1: 
+When scheduling a deliveries the input should be suitable.
