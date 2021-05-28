@@ -5,8 +5,8 @@
 * The car should have the ability to turn left and right.
 * The car shall be able to to sense an obstacle
 * The car should be able to move at the chosen speed.
-* The app should be able to limit the speed of the car
-* The app should be able to turn on or off the car
+* The app should be able to limit the speed of the car.
+* The app should be able to turn the car on or off.
 * The car should have a camera that will display the front of the vehicle.
 
 **Non-Functional Requirements**
