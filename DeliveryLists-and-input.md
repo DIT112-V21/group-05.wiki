@@ -16,6 +16,6 @@
   * This takes the name of the currently logged in patient and only displays the Deliveries scheduled for them. 
 * Input page was added for scheduling deliveries that can be added by staff.
   * This allows the staff to add new deliveries to the list.
-*Input changes for scheduling deliveries.
-  *The date and time are now input using dialogs making it easier and more straight forward to use. 
-   While also making sure that the time and date all share the same format.
+* Input changes for scheduling deliveries.
+  * The date and time are now input using dialogs making it easier and more straight forward to use. 
+    While also making sure that the time and date all share the same format.
