@@ -1,4 +1,4 @@
-## Requirements - Milestone 1
+## Requirements - Milestone 1 & 4
 
 **Functional Requirements**
 * The car should have the ability to drive forward and backwards.
