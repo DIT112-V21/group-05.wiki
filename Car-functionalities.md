@@ -3,11 +3,18 @@
 **Functional Requirements**
 * The car should have the ability to drive forward and backwards.
 * The car should have the ability to turn left and right.
+* The car shall be able to to sense an obstacle
 * The car should be able to move at the chosen speed.
+* The app should be able to limit the speed of the car
+* The app should be able to turn on or off the car
+* The car should have a camera that will display the front of the vehicle.
 
 **Non-Functional Requirements**
 * The car should not go past a certain limit of speed due to security reasons.
 * The maintainability of the car should high in order to decrease the usage cost.
+* The sensors should have good reliability
+* The car should start decelerating within half a meter of an obstacle
+* The camera used should provide a clear image
 
 ## What has been done and why?
 
@@ -19,3 +26,7 @@ Because our target customers are hospitals. We have intended for the purposes fo
 * The car features an incrementing system which will increment the speed. In the car we have made a stimulation for every 10% equals roughly to a 'gear state'. 
   * The car starts of at neutralized position and when first moving the car will enter it's first gear and then the higher the 'gear state' the faster the car will go. Thus the user can move the vehicle at the chosen speed.
   * By using the speed limiter inside the app we can set a cap to the maximum gear the car will use. This is our safety precaution that the staff can edit as they see fit. 
+* The car features a built in camera that displays the front view of the vehicle.
+  * The camera is meant as a feature that will let the staff use the car from a distance without relying on direct vision of the vehicle to operate it. By using the camera the driver is now able to direct the car appropriately without any troubles.
+* The app itself features a way to turn off the vehicle.
+  * This is important due to efficiency of saving the lifespan of the batteries and to make sure we don't waste any lifespan of the car. Because keeping the car active at all times will end up damaging the vehicle in the long term.
