@@ -7,7 +7,7 @@
 
 **Non-Functional Requirements**
 * The car should not go past a certain limit of speed due to security reasons.
-* The The maintainability of the car should high in order to decrease the usage cost.
+* The maintainability of the car should high in order to decrease the usage cost.
 
 ## What has been done and why?
 
