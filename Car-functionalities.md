@@ -11,7 +11,7 @@
 
 ## What has been done and why?
 
-Because our target customers are hospitals. We have intended for the purposes for the car to be mainly used in the hospital & medical industry. The reason for this is to lessen the spreading of the current ongoing pandemic. Hence when we implemented the functionalities of the car we only considered those usage scenarios. The car has a set of very basic functions that makes a car and the reason for this is because we believed it was unnecessary to include them in a delivery remote controlled vehicle.
+Because our target customers are hospitals. We have intended for the purposes for the car to be mainly used in the hospital & medical industry. The reason for this is to lessen the spreading of the current ongoing pandemic. Hence when we implemented the functionalities of the car we mainly considered those usage scenarios. The car has a set of very basic functions that makes a car and the reason for this is because we believed it was unnecessary to include more complex features in a delivery remote controlled vehicle. Most of the features can therefore be found in the control application (see [milestone 2](https://github.com/DIT112-V21/group-05/wiki/Connectivity-between-mobile-device-and-emulator) and milestone 5).
 
 * The car features the very basic mechanisms that builds a standard car. 
   * Main functionalities such as driving forward/backwards and turning the car in either of the two directions, left and right.
