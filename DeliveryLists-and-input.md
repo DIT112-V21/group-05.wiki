@@ -10,6 +10,10 @@
 
 
 ## What has been done and why?
+Since this system is for delivering we added a delivery system to keep track and add new deliveries in the same app that the staff use to deliver with the car.
+The staff are able to add new deliveries and view a list of completed and ongoing deliveries.
+While the patients are able to view incoming deliveries and confirm them when they have arrived. The features are in the application in milestone 5.
+
 * Delivery List page was added to the App.
   * This allows the patients to view the deliveries scheduled.
 * Personal List was added in place of the  normal list when user is logged in as a patient.
