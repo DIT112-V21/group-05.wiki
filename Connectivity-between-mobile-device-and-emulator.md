@@ -18,9 +18,11 @@ Our customers are going to be hospital staff, which means that some (or most) of
   * When a user opens the control page, the application will connect to the broker in a few seconds. The only thing user needs to do is to use the buttons on the page to control the smartcar.
 * The mobile application is broadcasting the video feed from the smartcar on the control page.
   * This makes it easier for users to control the car, since it allows them to see what's around the car.
+  * For example, when a hospital staff is controlling the car and delivering pills, they can use the video feed on the control page in order to see if there are obstacles on the way or if they reached the destination.
   * Users do not need to do anything extra to turn this function on, it automatically turns on with the smartcar.
 * Mobile application uses a drawer menu for navigation,
   * This improves the applications quality by making the navigation between pages simpler.
+  
   
 
 
