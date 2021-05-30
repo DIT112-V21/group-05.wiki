@@ -1,5 +1,3 @@
-This page is linked in the page for [milestone 1](https://github.com/DIT112-V21/group-05/wiki/Car-functionalities) so changing the name of this page will break that link. Please update that link if you rename this page
-
 ## Requirements
 **Functional Requirements:**
 
