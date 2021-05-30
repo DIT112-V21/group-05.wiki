@@ -15,7 +15,7 @@ The staff are able to add new deliveries and view a list of ongoing deliveries.
 While the patients are able to view incoming deliveries and confirm them when they have arrived. The features are in the application in milestone 5 of the [Feature Specification](https://github.com/DIT112-V21/group-05/wiki/Features-specification).
 
 * Delivery List page was added to the App.
-  * This allows the patients to view the deliveries scheduled.
+  * This allows the patients to view the deliveries scheduled and confirm receiving them.
 * Personal List was added in place of the normal list when the user is logged in as a patient.
   * This takes the name of the currently logged-in patient and only displays the Deliveries scheduled for them. 
 * Input page was added for scheduling deliveries that can be added by staff.
