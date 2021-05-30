@@ -1,5 +1,7 @@
 When logged in to the app as a staff, you will have a different UI. The drawer menu is accessible from each page. In order to access the drawer menu, simply click on the burger button placed on the top left corner.  
 
+![](https://cdn.discordapp.com/attachments/838729890245247028/848562342518325278/Screenshot_2021-05-30_at_16.03.43.png)
+
 When the button is clicked, this menu will show up on your screen.
 
 ![](https://cdn.discordapp.com/attachments/838729890245247028/848558626843000852/unknown.png)
