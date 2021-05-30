@@ -1,5 +1,6 @@
 When you open the app, the first page you will see is the log in page (unless you are already logged in) and it will look like this: 
 
+
 ![](https://cdn.discordapp.com/attachments/838729890245247028/848569324335530004/Screenshot_2021-05-30_at_16.31.28.png)
 
 On this page, you can either log in to the app by using your email adress and password or you can navigate to the register page to create a new account.
