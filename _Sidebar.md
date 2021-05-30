@@ -1,6 +1,15 @@
 **Wiki**
 
 * [Home](https://github.com/DIT112-V21/group-05/wiki)
+* Installation guide for users
+* User Manual
+  * Register Page
+  * Login Page
+  * Staff Drawer Menu
+  * Patient Drawer Menu
+  * Car Control User Interface
+  * Delivery List
+
 
 **Milestones**
 
