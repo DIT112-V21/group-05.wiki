@@ -1,4 +1,4 @@
-## Requirements
+## Requirements - Milestone 2
 
 **Functional Requirements:**
 * The application shall be connected to an MQTT broker.
