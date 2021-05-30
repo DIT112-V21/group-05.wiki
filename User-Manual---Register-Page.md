@@ -3,7 +3,7 @@ Register page is only accessible from log in page. Once you navigate to the regi
 ![](https://cdn.discordapp.com/attachments/838729890245247028/848565370972799006/Screenshot_2021-05-30_at_16.15.45.png)
 
 In order to create an account, you have to enter your full name, email address and choose a password.
-You will input these information to the respective text input field from below.
+You will input these information to the respective text input fields from below.
 
 ![](https://cdn.discordapp.com/attachments/838729890245247028/848566888303689748/Screenshot_2021-05-30_at_16.21.48.png)
 
