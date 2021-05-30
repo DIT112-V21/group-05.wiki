@@ -1,20 +1,26 @@
 ## Requirements - Milestone 1 & 4
 
-**Functional Requirements**
+### Functional Requirements
+**Milestone 1 - Basic Car functionalities**
 * The car should have the ability to drive forward and backwards.
 * The car should have the ability to turn left and right.
-* The car shall be able to to sense an obstacle
+* The car shall be able to to sense an obstacle and avoid it.
+
+**Milestone 4 - Extra Features**
 * The car should be able to move at the chosen speed.
 * The app should be able to limit the speed of the car.
 * The app should be able to turn the car on or off.
 * The car should have a camera that will display the front of the vehicle.
 
-**Non-Functional Requirements**
+### Non-Functional Requirements
+**Milestone 1 - Basic Car functionalities**
 * The car should not go past a certain limit of speed due to security reasons.
 * The maintainability of the car should high in order to decrease the usage cost.
-* The sensors should have good reliability
-* The car should start decelerating within half a meter of an obstacle
-* The camera used should provide a clear image
+* The sensors should have good reliability.
+
+**Milestone 4 - Extra Features**
+* The car should start decelerating within half a meter of an obstacle.
+* The camera used should provide a clear image.
 
 ## What has been done and why?
 
