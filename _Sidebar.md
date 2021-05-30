@@ -7,7 +7,7 @@
   * [Log in Page](https://github.com/DIT112-V21/group-05/wiki/User-Manual-Log-in-page)
   * [Staff Drawer Menu](https://github.com/DIT112-V21/group-05/wiki/User-Manual---Staff-Drawer-Menu)
   * [Patient Drawer Menu](https://github.com/DIT112-V21/group-05/wiki/User-Manual---Patient-Drawer-Menu)
-  * Car Control User Interface
+  * [Car Control User Interface](https://github.com/DIT112-V21/group-05/wiki/Car-Control-User-Interface)
   * [Delivery List](https://github.com/DIT112-V21/group-05/wiki/User-Manual-Delivery-List)
 
 
