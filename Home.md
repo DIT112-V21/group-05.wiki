@@ -1,3 +1,3 @@
-# Welcome to the group 05 wiki!
+# Welcome!
 
 **_Check the sidebar to navigate the wiki_**
