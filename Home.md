@@ -24,3 +24,4 @@ Click [here](https://github.com/DIT112-V21/group-05/wiki/Installation-guide) to 
 * [Car functionalities & Extra Features](https://github.com/DIT112-V21/group-05/wiki/Car-functionalities-&-Extra-Features) for milestone 1 & 4
 * [Mobile App & Connectivity between mobile device and emulator](https://github.com/DIT112-V21/group-05/wiki/Mobile-App-&-Connectivity-between-mobile-device-and-emulator) for milestone 2 & 3
 * [Delivery System](https://github.com/DIT112-V21/group-05/wiki/Delivery-system) for milestone 5
+* [Finalize the project](https://github.com/DIT112-V21/group-05/wiki/Finalize-the-project) for milestone 6
