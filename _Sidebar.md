@@ -1,8 +1,6 @@
-**Wiki**
-
 * [Home](https://github.com/DIT112-V21/group-05/wiki)
 * [Installation guide for users](https://github.com/DIT112-V21/group-05/wiki/Installation-guide)
-* User Manuals
+### User Manuals
   * [Register Page](https://github.com/DIT112-V21/group-05/wiki/User-Manual---Register-Page)
   * [Log in Page](https://github.com/DIT112-V21/group-05/wiki/User-Manual-Log-in-page)
   * [Staff Drawer Menu](https://github.com/DIT112-V21/group-05/wiki/User-Manual---Staff-Drawer-Menu)
@@ -11,7 +9,7 @@
   * [Delivery List](https://github.com/DIT112-V21/group-05/wiki/User-Manual-Delivery-List)
 
 
-**Milestones**
+### Milestones
 
 * [Car Functionalities & Extra Features](https://github.com/DIT112-V21/group-05/wiki/Car-functionalities-&-Extra-Features)
 * [Connectivity between mobile device and emulator](https://github.com/DIT112-V21/group-05/wiki/Connectivity-between-mobile-device-and-emulator)
