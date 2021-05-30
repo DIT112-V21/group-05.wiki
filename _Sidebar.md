@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/DIT112-V21/group-05/wiki)
 * [Installation guide for users](https://github.com/DIT112-V21/group-05/wiki/Installation-guide)
-* User Manual
+* User Manuals
   * [Register Page](https://github.com/DIT112-V21/group-05/wiki/User-Manual---Register-Page)
   * [Log in Page](https://github.com/DIT112-V21/group-05/wiki/User-Manual-Log-in-page)
   * [Staff Drawer Menu](https://github.com/DIT112-V21/group-05/wiki/User-Manual---Staff-Drawer-Menu)
