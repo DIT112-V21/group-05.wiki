@@ -1,16 +1,23 @@
 ## Requirements - Milestone 2 & 3
 
 **Functional Requirements:**
-* The application shall be connected to an MQTT broker.
-* The smartcar shall be connected to an MQTT broker.
+**Milestone 2 - Mobile App**
 * The system shall allow the user to control the smartcar with the application.
 * The application shall show the smartcar's live video feed.
 * The user should be able to control the vehicle using their phone.
 * The application should be able to navigate the car to a specific destination.
 
+**Milestone 3 - Connectivity**
+* The application shall be connected to an MQTT broker.
+* The smartcar shall be connected to an MQTT broker.
+
+
 **Non-Functional Requirements:**
+**Milestone 2 - Mobile App**
+* The smartcar controls should be manageable and easy to use with the application.
+
+**Milestone 3 - Connectivity**
 * Connecting the application to the smartcar should be as easy as possible.
-* The smartcar controls should be manageable with the application.
 * The process should be clean and quick for user friendliness.
 * The connectivity should have a stable signal.
 * The connection process should be in 3 seconds.
