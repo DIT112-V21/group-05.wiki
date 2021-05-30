@@ -43,10 +43,10 @@ Make sure you are navigating to the "\group-05\android\androidappcar" folder whe
 
 **The App**
 
-Once the app has been opened you can choose to either register or log in as an existing user. Depending on the information filed in when logging in you will either log in as a staff or patient. These two user types has differing layouts. Staff having access to the Control UI for the car.
+Once the app has been opened you can choose to either register or log in as an existing user. Depending on the information filed in when logging in you will either log in as a staff or patient. These two user types have different layouts. Staff has access to the Control UI for the car.
 
 **The Car**
 
-Open up SMCE Godot application on your device and when adding a new sketch, navigate to \group-05\arduino\smartcar\smartcar.ino and compile the sketch. Once compiled start the sketch and it will automatically connect to the same mqtt broker and topic the app is set to.
+Open up SMCE Godot application on your device and when adding a new sketch, navigate to \group-05\arduino\smartcar\smartcar.ino and compile the sketch. Once compiled, start the sketch and it will automatically connect to the same mqtt broker and topic the app is set to.
 
 For additional information on how to operate and use the app please refer to our User Guide.
