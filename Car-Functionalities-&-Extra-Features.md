@@ -22,11 +22,11 @@ Because our target customers are hospitals. We have intended for the purposes fo
 
 * The car features the very basic mechanisms that builds a standard car. 
   * Main functionalities such as driving forward/backwards and turning the car in either of the two directions, left and right.
-  * There is also an extra feature that will help in preventing the car getting damaged in any accidents, namely crashing onto an obstacle. The car will automatically detect if there's any object in it's path and it will automatically push the breaks and cease any actions in the obstacle's directions. If you tried to move forward with an obstacle in-front it will not accept the command, and vice versa. 
-* The car features an incrementing system which will increment the speed. In the car we have made a stimulation for every 10% equals roughly to a 'gear state'. 
-  * The car starts of at neutralized position and when first moving the car will enter it's first gear and then the higher the 'gear state' the faster the car will go. Thus the user can move the vehicle at the chosen speed.
+  * There is also an extra feature that will help in preventing the car getting damaged in any accidents, namely crashing into an obstacle. The car will automatically detect if there's any object in it's path and it will push the breaks to cease any attempt at moving further in the direction of the obstacle. If you tried to move forward with an obstacle in-front it will not accept the command, and vice versa. 
+* The car features an incrementing system which will increment the speed. In the car we have made a stimulation where every 10% roughly equates to a 'gear state'. 
+  * The car starts of in a neutral position and when first moving, the car will enter it's first gear and then the higher the 'gear state' the faster the car will go. Thus the user can move the vehicle at the chosen speed.
   * By using the speed limiter inside the app we can set a cap to the maximum gear the car will use. This is our safety precaution that the staff can edit as they see fit. 
 * The car features a built in camera that displays the front view of the vehicle.
   * The camera is meant as a feature that will let the staff use the car from a distance without relying on direct vision of the vehicle to operate it. By using the camera the driver is now able to direct the car appropriately without any troubles.
 * The app itself features a way to turn off the vehicle.
-  * This is important due to efficiency of saving the lifespan of the batteries and to make sure we don't waste any lifespan of the car. Because keeping the car active at all times will end up damaging the vehicle in the long term.
+  * This is important due to efficiency of saving the lifespan of the batteries and to make sure we don't waste any lifespan of the car. Because keeping the car active at all times could end up damaging the vehicle in the long term.
