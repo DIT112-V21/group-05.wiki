@@ -1,3 +1,4 @@
+# Milestone 6 - Finalize the project
 ## Requirements
 
 **Functional Requirements**
