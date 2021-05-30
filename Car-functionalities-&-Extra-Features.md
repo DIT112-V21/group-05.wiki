@@ -1,7 +1,7 @@
 ## Requirements - Milestone 1 & 4
 
 ### Functional Requirements
-**Milestone 1 - Basic Car functionalities**
+**Milestone 1 - Basic Car Functionalities**
 * The car should have the ability to drive forward and backwards.
 * The car should have the ability to turn left and right.
 * The car shall be able to to sense an obstacle and avoid it.
