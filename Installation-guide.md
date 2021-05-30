@@ -38,7 +38,7 @@ Make sure you are navigating to the "\group-05\android\androidappcar" folder whe
 
 ## Step 4:
 
-### Running the software and the car emulator:**
+### Running the software and the car emulator:
 
 **The App**
 Once the app has been opened you can choose to either register or log in as an existing user. Depending on the information filed in when logging in you will either log in as a staff or patient. These two user types has differing layouts. Staff having access to the Control UI for the car.
