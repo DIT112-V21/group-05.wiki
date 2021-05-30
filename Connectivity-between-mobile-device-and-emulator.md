@@ -1,7 +1,8 @@
 ## Requirements
 
 **Functional Requirements:**
-* The application shall be connected to the smartcar via an MQTT broker.
+* The application shall be connected to an MQTT broker.
+* The smartcar shall be connected to an MQTT broker.
 * The system shall allow the user to control the smartcar with the application.
 * The application shall show the smartcars live video feed.
 
